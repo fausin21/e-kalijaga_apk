@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">E-Kalijaga</string>
+    <string name="no_internet_title">Tidak Ada Koneksi Internet</string>
+    <string name="no_internet_message">Periksa koneksi internet kamu, lalu coba lagi.\nServer E-Kalijaga mungkin juga sedang bermasalah.</string>
+    <string name="retry">Coba Lagi</string>
+</resources>
